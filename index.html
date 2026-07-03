@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            Lumina Ceramics — Handmade Stoneware, Thrown and Fired in Small
+            Batches
+        </title>
+        <meta
+            name="description"
+            content="Lumina Ceramics is a small studio making functional stoneware pottery by hand, glazed and fired in small batches."
+        />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,440;0,9..144,560;1,9..144,400&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="./src/style.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header">
+            <div class="wrap header-inner">
+                <a href="#top" class="wordmark">Lumina<span>Ceramics</span></a>
+
+                <button
+                    class="nav-toggle"
+                    id="navToggle"
+                    aria-expanded="false"
+                    aria-controls="primaryNav"
+                >
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="visually-hidden">Menu</span>
+                </button>
+
+                <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+                    <a href="#craft">Craft</a>
+                    <a href="#collection">Collection</a>
+                    <a href="#story">Story</a>
+                    <a href="#visit">Visit</a>
+                    <a href="#newsletter">Newsletter</a>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main">
+            <!-- Hero -->
+            <section class="hero" id="top">
+                <div class="wrap hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Studio Pottery, By Hand</p>
+                        <h1>Formed by hand.<br />Made to last.</h1>
+                        <p class="hero-lede">
+                            Lumina Ceramics is a small studio dedicated to
+                            functional pottery, shaped slowly and finished with
+                            care. Each piece begins as raw clay and ends on your
+                            table, holding coffee, flowers, or simply the quiet
+                            of a well-made object.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#collection" class="btn btn--primary"
+                                >View the Collection</a
+                            >
+                            <a href="#visit" class="btn btn--ghost"
+                                >Visit the Studio</a
+                            >
+                        </div>
+                    </div>
+
+                    <div class="hero-visual" data-animate>
+                        <svg
+                            class="vessel"
+                            viewBox="0 0 300 560"
+                            role="img"
+                            aria-label="Line illustration of a tall, softly rounded ceramic vessel, glaze catching the light along one edge"
+                        >
+                            <defs>
+                                <clipPath id="vesselClip">
+                                    <path
+                                        d="M150 12 C100 12 82 46 88 92 C92 122 108 138 108 172 L108 508 C108 536 124 548 150 548 C176 548 192 536 192 508 L192 172 C192 138 208 122 212 92 C218 46 200 12 150 12 Z"
+                                    />
+                                </clipPath>
+                                <linearGradient
+                                    id="clayFill"
+                                    x1="0"
+                                    y1="0"
+                                    x2="1"
+                                    y2="1"
+                                >
+                                    <stop class="stop-a" offset="0"></stop>
+                                    <stop class="stop-b" offset="1"></stop>
+                                </linearGradient>
+                            </defs>
+                            <path
+                                class="vessel__body"
+                                d="M150 12 C100 12 82 46 88 92 C92 122 108 138 108 172 L108 508 C108 536 124 548 150 548 C176 548 192 536 192 508 L192 172 C192 138 208 122 212 92 C218 46 200 12 150 12 Z"
+                                fill="url(#clayFill)"
+                            />
+                            <g clip-path="url(#vesselClip)">
+                                <rect
+                                    class="vessel__sheen"
+                                    x="-220"
+                                    y="-20"
+                                    width="140"
+                                    height="600"
+                                    transform="rotate(18 0 280)"
+                                >
+                                    <animate
+                                        attributeName="x"
+                                        values="-220;340;-220"
+                                        dur="9s"
+                                        begin="1s"
+                                        repeatCount="indefinite"
+                                    />
+                                </rect>
+                            </g>
+                            <path
+                                class="vessel__outline"
+                                d="M150 12 C100 12 82 46 88 92 C92 122 108 138 108 172 L108 508 C108 536 124 548 150 548 C176 548 192 536 192 508 L192 172 C192 138 208 122 212 92 C218 46 200 12 150 12 Z"
+                                fill="none"
+                            />
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!-- The Craft -->
+            <section class="craft" id="craft">
+                <div class="wrap">
+                    <div class="section-head" data-animate>
+                        <p class="eyebrow">The Craft</p>
+                        <h2>Four stages, one pair of hands</h2>
+                        <p class="section-lede">
+                            Every piece we make passes through the same hands,
+                            from the first pull on the wheel to the final glaze
+                            firing. We work in small batches, rarely more than a
+                            dozen pieces at a time, because pottery made in a
+                            hurry looks like it.
+                        </p>
+                    </div>
+
+                    <ol class="process-grid">
+                        <li class="process-step" data-animate>
+                            <span class="process-step__num">01</span>
+                            <h3>Clay</h3>
+                            <p>
+                                We source stoneware clay for its strength and
+                                warmth underhand. It throws well, holds detail,
+                                and ages into a soft patina with daily use.
+                            </p>
+                        </li>
+                        <li class="process-step" data-animate>
+                            <span class="process-step__num">02</span>
+                            <h3>Form</h3>
+                            <p>
+                                Each shape is thrown or hand-built, then trimmed
+                                once leather-hard. We favor restraint over
+                                ornament: a gentle curve, a settled base,
+                                proportions that feel right before you can
+                                explain why.
+                            </p>
+                        </li>
+                        <li class="process-step" data-animate>
+                            <span class="process-step__num">03</span>
+                            <h3>Glaze</h3>
+                            <p>
+                                Our glazes are mixed in-house and tested over
+                                months. We keep a palette of five or six tones
+                                at any given time, all drawn from the same quiet
+                                register: bone, ash, clay, stone.
+                            </p>
+                        </li>
+                        <li class="process-step" data-animate>
+                            <span class="process-step__num">04</span>
+                            <h3>Fire</h3>
+                            <p>
+                                Pieces are bisque fired, glazed, then fired
+                                again at high temperature. What comes out of the
+                                kiln is permanent. No two pieces are identical,
+                                and we consider that a feature of the process.
+                            </p>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Collection Highlights -->
+            <section class="collection" id="collection">
+                <div class="wrap">
+                    <div class="section-head" data-animate>
+                        <p class="eyebrow">Collection Highlights</p>
+                        <h2>Four ways to bring a piece home</h2>
+                    </div>
+
+                    <div class="collection-grid">
+                        <article class="piece-card piece-card--a" data-animate>
+                            <div class="piece-card__frame">
+                                <img
+                                    src="./src/assets/piece-card-1.jpg"
+                                    alt="Stack of matte stoneware mugs and shallow bowls in muted clay and bone tones, arranged for daily use on a wooden table"
+                                    loading="lazy"
+                                    width="640"
+                                    height="760"
+                                />
+                            </div>
+                            <h3>The Everyday Set</h3>
+                            <p>
+                                Mugs, bowls, and small plates built for daily
+                                rotation. Thick enough to hold heat, light
+                                enough to lift without thinking about it.
+                            </p>
+                        </article>
+
+                        <article class="piece-card piece-card--b" data-animate>
+                            <div class="piece-card__frame">
+                                <img
+                                    src="./src/assets/piece-card-2.jpg"
+                                    alt="Two tall minimal stoneware vases in soft ash grey, one holding a single dried flower stem against a plain backdrop"
+                                    loading="lazy"
+                                    width="640"
+                                    height="760"
+                                />
+                            </div>
+                            <h3>The Vessel Series</h3>
+                            <p>
+                                Vases and pitchers in elongated, minimal forms.
+                                Designed to hold a single stem or a loose
+                                armful, equally at home empty.
+                            </p>
+                        </article>
+
+                        <article class="piece-card piece-card--a" data-animate>
+                            <div class="piece-card__frame">
+                                <img
+                                    src="./src/assets/piece-card-3.jpg"
+                                    alt="Place setting of matte stoneware dinner plates, a side plate, and a bowl stacked together in a single unifying stone glaze"
+                                    loading="lazy"
+                                    width="640"
+                                    height="760"
+                                />
+                            </div>
+                            <h3>The Tableware Edition</h3>
+                            <p>
+                                A pared-back dinner service in matte stoneware.
+                                Stackable, durable, and finished in a single
+                                unifying glaze so mismatched pieces still read
+                                as a set.
+                            </p>
+                        </article>
+
+                        <article class="piece-card piece-card--b" data-animate>
+                            <div class="piece-card__frame">
+                                <img
+                                    src="./src/assets/piece-card-4.jpg"
+                                    alt="Ceramic bowl with a slight asymmetry and subtle glaze pooling near the rim, marked as a studio second, resting on raw linen"
+                                    loading="lazy"
+                                    width="640"
+                                    height="760"
+                                />
+                            </div>
+                            <h3>Studio Seconds</h3>
+                            <p>
+                                Pieces with minor asymmetries or glaze
+                                variation, offered at a reduced price. Fully
+                                functional, simply imperfect in ways only a
+                                potter would notice.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Studio Story -->
+            <section class="story" id="story">
+                <div class="wrap story-grid">
+                    <div class="story-image" data-animate>
+                        <img
+                            src="./src/assets/story-image.jpg"
+                            alt="A small converted garage pottery studio holding a single wheel and a compact kiln, from the early days of Lumina Ceramics"
+                            loading="lazy"
+                            width="900"
+                            height="1100"
+                        />
+                    </div>
+                    <div class="story-copy" data-animate>
+                        <p class="eyebrow eyebrow--inverse">Studio Story</p>
+                        <h2>Where a grey surface turns out to hold depth</h2>
+                        <p>
+                            Lumina Ceramics started in a converted garage with
+                            one wheel and a kiln that could barely hold ten
+                            pieces at a time. The name comes from the moment
+                            glaze catches light after firing, the point where a
+                            plain grey surface turns out to hold depth.
+                        </p>
+                        <p>
+                            The studio has grown since then, but the process
+                            hasn't changed much. We still throw everything
+                            ourselves. We still test glazes by hand, keeping
+                            notebooks of temperature and timing going back
+                            years. We still believe a bowl should feel good in
+                            the hand before it needs to look good on a shelf.
+                        </p>
+                        <p>
+                            We make objects meant for use, not display. A mug
+                            develops a history of stains and small chips. A bowl
+                            earns its scratches. That wear is part of the
+                            object's life, and we'd rather make things that age
+                            honestly than things that stay pristine and unused
+                            in a cabinet.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Process & Care -->
+            <section class="care">
+                <div class="wrap">
+                    <div class="care-card" data-animate>
+                        <p class="eyebrow">Process &amp; Care</p>
+                        <h2>
+                            Handmade stoneware is durable, not indestructible
+                        </h2>
+                        <ul class="care-list">
+                            <li>
+                                Dishwasher safe, though handwashing extends the
+                                life of the glaze
+                            </li>
+                            <li>
+                                Microwave safe for reheating, not for prolonged
+                                high heat
+                            </li>
+                            <li>
+                                Avoid sudden temperature changes, such as moving
+                                a piece from freezer to oven
+                            </li>
+                            <li>
+                                Expect slight variation in weight, glaze, and
+                                color between pieces from the same batch
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Visit the Studio -->
+            <section class="visit" id="visit">
+                <div class="wrap visit-grid">
+                    <div class="visit-copy" data-animate>
+                        <p class="eyebrow">Visit the Studio</p>
+                        <h2>See the work in the space where it's made</h2>
+                        <p>
+                            We open the studio for viewings by appointment, on
+                            the first Saturday of each month, and during
+                            seasonal sample sales. Details are shared through
+                            our newsletter before they're posted anywhere else.
+                        </p>
+                        <dl class="visit-details">
+                            <div>
+                                <dt>Studio Hours</dt>
+                                <dd>Tuesday to Saturday, 10am to 4pm</dd>
+                            </div>
+                            <div>
+                                <dt>Location</dt>
+                                <dd>By appointment only</dd>
+                            </div>
+                        </dl>
+                        <a href="#newsletter" class="btn btn--primary"
+                            >Book a Studio Visit</a
+                        >
+                    </div>
+                    <div class="visit-image" data-animate>
+                        <img
+                            src="./src/assets/visit-image.jpg"
+                            alt="Sunlit studio interior with open shelves of finished stoneware pieces awaiting pickup, ready for a scheduled visit"
+                            loading="lazy"
+                            width="900"
+                            height="700"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            <!-- Newsletter -->
+            <section class="newsletter" id="newsletter">
+                <div class="wrap newsletter-inner" data-animate>
+                    <p class="eyebrow">Newsletter Signup</p>
+                    <h2>Stay close to the kiln</h2>
+                    <p class="newsletter-lede">
+                        We send one email a month. New glazes, studio updates,
+                        and early access to limited runs before they're listed
+                        publicly. No noise, no daily inbox clutter.
+                    </p>
+
+                    <form
+                        id="newsletterForm"
+                        class="newsletter-form"
+                        novalidate
+                    >
+                        <div class="field">
+                            <label for="email" class="visually-hidden"
+                                >Email address</label
+                            >
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="you@email.com"
+                                autocomplete="email"
+                                aria-describedby="emailStatus"
+                            />
+                            <button
+                                type="submit"
+                                id="subscribeBtn"
+                                class="btn btn--primary"
+                            >
+                                <span class="btn-label">Subscribe</span>
+                            </button>
+                        </div>
+                        <p
+                            id="emailStatus"
+                            class="form-status"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+                    </form>
+
+                    <p class="newsletter-fine">
+                        We respect your inbox as much as we respect a good clean
+                        line. Unsubscribe any time.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="wrap footer-grid">
+                <div class="footer-brand">
+                    <p class="wordmark wordmark--footer">
+                        Lumina<span>Ceramics</span>
+                    </p>
+                    <p>
+                        Handmade stoneware, thrown and fired in small batches.
+                    </p>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="#collection">Shop</a>
+                    <a href="#story">Studio</a>
+                    <a href="#">Journal</a>
+                    <a href="#">Contact</a>
+                </nav>
+
+                <nav class="footer-social" aria-label="Social">
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                    <a href="#">Email</a>
+                </nav>
+            </div>
+            <div class="wrap footer-bottom">
+                <p>
+                    &copy; <span id="year"></span> Lumina Ceramics. All pieces
+                    made by hand, one at a time.
+                </p>
+            </div>
+        </footer>
+
+        <script src="./src/main.js" type="module"></script>
+    </body>
+</html>
